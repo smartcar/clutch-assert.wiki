@@ -1,5 +1,3 @@
-# Changelog
-
 <a name="master"></a>
 ## [master](https://github.com/smartcar/clutch-assert/compare/v0.1.1...master) (2017-06-26)
 
